@@ -1,0 +1,36 @@
+{
+  "name": "claude-mem-opencode",
+  "version": "1.0.0",
+  "description": "Claude-Mem plugin for OpenCode - persistent memory across sessions",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "bun test"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.1.60",
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "claude-mem",
+    "memory",
+    "context"
+  ],
+  "author": "Claude-Mem Team",
+  "license": "AGPL-3.0"
+}
